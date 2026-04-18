@@ -1,0 +1,104 @@
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    </header>
+    <img class="navpic" src="Navtwo.png" alt=""> <br><br>
+
+    <main>
+        <div id="theWrap">
+            <h1 id="sihdr">Sign Up</h1>
+            <!--Purpose of onsubmit: This form collects user information for the signup.
+            When the user clicks Submit, validateForm() runs first.
+            If all inputs are valid, the form submits.
+            If there are errors, messages appear below the fields.
+            -->
+            <form onsubmit="return validateForm()">
+                
+                <div id="basInfo">
+                    <p><b>Details</b></p><br>
+                    <div id="basInfogroup">
+
+                        <label>Full Name:</label>
+                        <input type="text" id="fullName" onfocus="focusField(this)" onblur="blurField(this)">
+                        <span id="nameError"></span>
+
+                        <label>Birth Date:</label>
+                        <input type="date" id="birthDate">
+                        <span id="birthError"></span>
+
+                        <label>Sex:</label>
+                        <input type="radio" name="sex" value="male"> Male
+                        <input type="radio" name="sex" value="female"> Female
+                        <span id="sexError"></span>
+
+                        <label>Email:</label>
+                        <input type="email" id="email" onfocus="focusField(this)" onblur="blurField(this)">
+                        <span id="emailError"></span>
+
+                        <label>Username:</label>
+                        <input type="text" id="userName" onfocus="focusField(this)" onblur="blurField(this)">
+                        <span id="userError"></span>
+
+                        <label>Password:</label>
+                        <input type="password" id="password" onfocus="focusField(this)" onblur="blurField(this)">
+                        <span id="passError"></span>
+
+                        <label>Confirm Password:</label>
+                        <input type="password" id="confPsword" onfocus="focusField(this)" onblur="blurField(this)">
+                        <span id="confirmError"></span>
+                    </div>
+                </div>
+
+                <div id="topQues">
+                    <div id="topQuesgroup">
+                        <p><b>Questions</b></p>
+                        <p>How did you hear about us?</p>
+                        <select id="area">
+                            <option value="">-- choose --</option>
+                            <option value="socmed">Social Media</option>
+                            <option value="school">School</option>
+                            <option value="familyfriends">Family/Friends</option>
+                        </select>
+                        <span id="areaError"></span><br>
+
+                        <p>What activities would you like to join?</p>
+                        <input type="checkbox" id="traColl" name="activity" value="traColl"> Trash Collection <br>
+                        <input type="checkbox" id="recSort" name="activity" value="recSort"> Recycling Sort <br>
+                        <input type="checkbox" id="awaCamp" name="activity" value="awaCamp"> Awareness Campaign <br>
+                        <input type="checkbox" id="trPlant" name="activity" value="trPlant"> Mangrove Tree Planting <br>
+                        <span id="activityError"></span><br>
+
+                        <p>What age group are you in?</p>
+                        <input type="radio" name="ageGroup" value="13to15"> 13–15 <br>
+                        <input type="radio" name="ageGroup" value="16to18"> 16–18 <br>
+                        <input type="radio" name="ageGroup" value="19to21"> 19–21 <br>
+                        <span id="ageError"></span>
+                    </div>
+                </div>
+
+                <div id="subButt">
+                    <p>"Young minds with a big heart can save the ocean by playing their part." - Shaney Lanete</p>
+                    <button type="submit">Join us, clean our seas!</button><br>
+                    <a href="https://saml-source.github.io/CalciumLanete_1QProject_v1/">Back to Homepage</a>
+                    <span id="successMessage"></span>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
